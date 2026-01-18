@@ -4,9 +4,9 @@
   "description": "Project for learning purpose",
   "main": "index.js",
   "scripts": {
-  "start": "node src/index.js",
-  "dev": "nodemon src/index.js"
-},
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
   "keywords": [
     "backend",
     "node",
@@ -16,6 +16,7 @@
   "author": "Lokendra",
   "license": "ISC",
   "dependencies": {
+    "axios": "^1.13.2",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
     "mongoose": "^9.1.3"

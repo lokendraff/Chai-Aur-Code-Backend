@@ -1,0 +1,12 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "creating simple backend to learn how to connect frontend and backend",
+  "main": "server.js",
+  "type" : "module",
+  "scripts": {
+    "start" : "node server.js"
+  },
+  "author": "lokendra",
+  "license": "ISC"
+}
